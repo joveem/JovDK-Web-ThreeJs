@@ -1,6 +1,7 @@
 import { InjectionToken, Provider } from '@angular/core';
 
-export interface ThreeEnvironmentConfig {
+export interface ThreeEnvironmentConfig
+{
     readonly cdnUrl?: string;
     readonly isLocal?: boolean;
 }

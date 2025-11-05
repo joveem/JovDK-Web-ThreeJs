@@ -2,11 +2,13 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { ThreeJsBaseSceneComponent } from './threejs-base-scene.component';
 
-describe('BaseSceneComponent', () => {
+describe('BaseSceneComponent', () =>
+{
     let component: ThreeJsBaseSceneComponent;
     let fixture: ComponentFixture<ThreeJsBaseSceneComponent>;
 
-    beforeEach(async () => {
+    beforeEach(async () =>
+    {
         await TestBed.configureTestingModule({
             imports: [ThreeJsBaseSceneComponent]
         })
@@ -17,7 +19,8 @@ describe('BaseSceneComponent', () => {
         fixture.detectChanges();
     });
 
-    it('should create', () => {
+    it('should create', () =>
+    {
         expect(component).toBeTruthy();
     });
 });
