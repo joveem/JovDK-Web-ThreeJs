@@ -128,11 +128,11 @@ export class ThreeJsBaseSceneComponent
     LoadCoin = async () =>
     {
         // let assetPath = this._cdnService.getContentUrl(assetDefinition.CdnPath);
-        let assetPath = this._cdnService.getContentUrl('public/_app/features/home/BASE-ANGULAR-PROJECT-01.glb');
+        let assetPath = this._cdnService.getContentUrl('public/_app/features/home/ahap-gc-01.glb');
         console.log('assetPath = ', assetPath);
 
-        let albedoTexturePath = this._cdnService.getContentUrl('public/_app/features/home/BASE-ANGULAR-PROJECT-01-texture-01-albedo-22.jpg');
-        let normalTexturePath = this._cdnService.getContentUrl('public/_app/features/home/BASE-ANGULAR-PROJECT-01-texture-01-normal-21.png');
+        let albedoTexturePath = this._cdnService.getContentUrl('public/_app/features/home/ahap-gc-01-texture-01-albedo-22.jpg');
+        let normalTexturePath = this._cdnService.getContentUrl('public/_app/features/home/ahap-gc-01-texture-01-normal-21.png');
 
         let albedoTexture =
             await new Promise<THREE.Texture>(
