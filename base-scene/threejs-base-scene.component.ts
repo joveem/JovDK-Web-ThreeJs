@@ -2,9 +2,9 @@
 import { Component, ElementRef, ViewChild, inject } from '@angular/core';
 import * as THREE from 'three';
 import { GLTFLoader, GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js'
-import { FBXLoader } from 'three/examples/jsm/loaders/FBXLoader';
+import { FBXLoader } from 'three/examples/jsm/loaders/FBXLoader.js';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
-import { DragControls } from 'three/examples/jsm/controls/DragControls';
+import { DragControls } from 'three/examples/jsm/controls/DragControls.js';
 import { MathUtils, clamp, lerp } from 'three/src/math/MathUtils.js';
 
 // third
@@ -16,7 +16,6 @@ import { THREE_ENVIRONMENT_CONFIG, ThreeEnvironmentConfig } from '../core/config
 
 @Component({
     selector: 'threejs-base-scene',
-    standalone: true,
     imports: [],
     templateUrl: './threejs-base-scene.component.html',
     styleUrl: './threejs-base-scene.component.css'
